@@ -1,1 +1,34 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/rA5u8fcp)
+# Program #2 Text Art APP
+
+## Sample Run
+
+```
+█████████████████████████████████████
+█                                   █
+█  $ sudo systemctl status sshd     █
+█  sshd.service - OpenBSD Secure She█
+█      Loaded: loaded (/lib/systemd/█
+█      Active: active (running) sinc█
+█        Docs: man:sshd(8)          █
+█                                   █
+█                                   █
+█                                   █
+█                                   █
+█                                   █
+█                                   █
+█████████████████████████████████████
+                 ███
+                 ███
+            █████████████
+
+
+ ████████████
+██          ██
+█    █  █    █
+█            █
+█   ██████  ██
+ ██        ██
+  ██████████
+   ███████
+
+```
